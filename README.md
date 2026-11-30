@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/669/">
-  <img src="https://imgs.xkcd.com/comics/experiment.png" alt="Experiment" height="260" />
+<a href="https://xkcd.com/988/">
+  <img src="https://imgs.xkcd.com/comics/tradition.png" alt="Tradition" height="260" />
 </a>
 
-**xkcd #669: Experiment**
+**xkcd #988: Tradition**
 
-> The other two are still lost on the infinite plane of uniform density.
+> An 'American tradition' is anything that happened to a baby boomer twice.
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
