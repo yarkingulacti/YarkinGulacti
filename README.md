@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/988/">
-  <img src="https://imgs.xkcd.com/comics/tradition.png" alt="Tradition" height="260" />
+<a href="https://xkcd.com/807/">
+  <img src="https://imgs.xkcd.com/comics/connected.png" alt="Connected" height="260" />
 </a>
 
-**xkcd #988: Tradition**
+**xkcd #807: Connected**
 
-> An 'American tradition' is anything that happened to a baby boomer twice.
+> Or love in general, for that matter. It just leads to the idea that either your love is pure, perfect, and eternal, and you are storybook-compatible in every way with no problems, or you're LYING when you say 'I love you'.
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
