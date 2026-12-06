@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/2656/">
-  <img src="https://imgs.xkcd.com/comics/scientific_field_prefixes.png" alt="Scientific Field Prefixes" height="260" />
+<a href="https://xkcd.com/1607/">
+  <img src="https://imgs.xkcd.com/comics/supreme_court.png" alt="Supreme Court" height="260" />
 </a>
 
-**xkcd #2656: Scientific Field Prefixes**
+**xkcd #1607: Supreme Court**
 
-> Massage: Theoretical (10), Quantum (6), High-energy (2), Computational (1), Marine (1), Astro- (None)
+> Writing for the majority, Justice Kennedy called the man's arguments that he could be either Alito or Ginsburg "surprisingly compelling, but ultimately unconvincing."
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
