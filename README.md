@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/1607/">
-  <img src="https://imgs.xkcd.com/comics/supreme_court.png" alt="Supreme Court" height="260" />
+<a href="https://xkcd.com/42/">
+  <img src="https://imgs.xkcd.com/comics/geico.jpg" alt="Geico" height="260" />
 </a>
 
-**xkcd #1607: Supreme Court**
+**xkcd #42: Geico**
 
-> Writing for the majority, Justice Kennedy called the man's arguments that he could be either Alito or Ginsburg "surprisingly compelling, but ultimately unconvincing."
+> David did this
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
