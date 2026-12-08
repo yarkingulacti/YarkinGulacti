@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/42/">
-  <img src="https://imgs.xkcd.com/comics/geico.jpg" alt="Geico" height="260" />
+<a href="https://xkcd.com/1790/">
+  <img src="https://imgs.xkcd.com/comics/sad.png" alt="Sad" height="260" />
 </a>
 
-**xkcd #42: Geico**
+**xkcd #1790: Sad**
 
-> David did this
+> With the right 90-degree rotation, any effect is a side effect.
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
