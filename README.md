@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/2489/">
-  <img src="https://imgs.xkcd.com/comics/bad_map_projection_the_greenland_special.png" alt="Bad Map Projection: The Greenland Special" height="260" />
+<a href="https://xkcd.com/1881/">
+  <img src="https://imgs.xkcd.com/comics/drone_training.png" alt="Drone Training" height="260" />
 </a>
 
-**xkcd #2489: Bad Map Projection: The Greenland Special**
+**xkcd #1881: Drone Training**
 
-> The projection for those who think the Mercator projection gives people a distorted idea of how big Greenland is, but a very accurate idea of how big it SHOULD be.
+> The joke will be on him in a few weeks when animal control shows up and takes custody of his Roomba.
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
