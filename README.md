@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/1881/">
-  <img src="https://imgs.xkcd.com/comics/drone_training.png" alt="Drone Training" height="260" />
+<a href="https://xkcd.com/54/">
+  <img src="https://imgs.xkcd.com/comics/science.jpg" alt="Science" height="260" />
 </a>
 
-**xkcd #1881: Drone Training**
+**xkcd #54: Science**
 
-> The joke will be on him in a few weeks when animal control shows up and takes custody of his Roomba.
+> Bonus points if you can identify the science in question
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
