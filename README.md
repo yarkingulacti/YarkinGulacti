@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/54/">
-  <img src="https://imgs.xkcd.com/comics/science.jpg" alt="Science" height="260" />
+<a href="https://xkcd.com/918/">
+  <img src="https://imgs.xkcd.com/comics/googleplus.png" alt="Google+" height="260" />
 </a>
 
-**xkcd #54: Science**
+**xkcd #918: Google+**
 
-> Bonus points if you can identify the science in question
+> On one hand, you'll never be able to convince your parents to switch. On the other hand, you'll never be able to convince your parents to switch!
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
