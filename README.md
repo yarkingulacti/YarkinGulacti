@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/1111/">
-  <img src="https://imgs.xkcd.com/comics/premiere.png" alt="Premiere" height="260" />
+<a href="https://xkcd.com/455/">
+  <img src="https://imgs.xkcd.com/comics/hats.png" alt="Hats" height="260" />
 </a>
 
-**xkcd #1111: Premiere**
+**xkcd #455: Hats**
 
-> 'But what's the buzz about the film?' 'We're hoping it's distracting.'
+> ...
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
