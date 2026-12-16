@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/1861/">
-  <img src="https://imgs.xkcd.com/comics/quantum.png" alt="Quantum" height="260" />
+<a href="https://xkcd.com/2097/">
+  <img src="https://imgs.xkcd.com/comics/thor_tools.png" alt="Thor Tools" height="260" />
 </a>
 
-**xkcd #1861: Quantum**
+**xkcd #2097: Thor Tools**
 
-> If you draw a diagonal line from lower left to upper right, that's the ICP 'Miracles' axis.
+> CORRECTION: After careful evaluation, we have determined that the axis label on this chart was printed backward.
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
