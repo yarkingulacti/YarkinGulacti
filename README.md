@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/455/">
-  <img src="https://imgs.xkcd.com/comics/hats.png" alt="Hats" height="260" />
+<a href="https://xkcd.com/1861/">
+  <img src="https://imgs.xkcd.com/comics/quantum.png" alt="Quantum" height="260" />
 </a>
 
-**xkcd #455: Hats**
+**xkcd #1861: Quantum**
 
-> ...
+> If you draw a diagonal line from lower left to upper right, that's the ICP 'Miracles' axis.
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
