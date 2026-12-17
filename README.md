@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/2097/">
-  <img src="https://imgs.xkcd.com/comics/thor_tools.png" alt="Thor Tools" height="260" />
+<a href="https://xkcd.com/2528/">
+  <img src="https://imgs.xkcd.com/comics/flag_map_sabotage.png" alt="Flag Map Sabotage" height="260" />
 </a>
 
-**xkcd #2097: Thor Tools**
+**xkcd #2528: Flag Map Sabotage**
 
-> CORRECTION: After careful evaluation, we have determined that the axis label on this chart was printed backward.
+> Delaware hopes to explore the western edge of areas marked with the Belgian flag, once the tornadoes die down.
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
