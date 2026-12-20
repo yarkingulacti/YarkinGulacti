@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/817/">
-  <img src="https://imgs.xkcd.com/comics/mutual.png" alt="Mutual" height="260" />
+<a href="https://xkcd.com/1312/">
+  <img src="https://imgs.xkcd.com/comics/haskell.png" alt="Haskell" height="260" />
 </a>
 
-**xkcd #817: Mutual**
+**xkcd #1312: Haskell**
 
-> A universe that needed someone to observe it in order to collapse it into existence would be a pretty sorry universe indeed.
+> The problem with Haskell is that it's a language built on lazy evaluation and nobody's actually called for it.
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
