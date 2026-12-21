@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/1312/">
-  <img src="https://imgs.xkcd.com/comics/haskell.png" alt="Haskell" height="260" />
+<a href="https://xkcd.com/2150/">
+  <img src="https://imgs.xkcd.com/comics/xkeyboarcd.png" alt="XKeyboarCD" height="260" />
 </a>
 
-**xkcd #1312: Haskell**
+**xkcd #2150: XKeyboarCD**
 
-> The problem with Haskell is that it's a language built on lazy evaluation and nobody's actually called for it.
+> The key caps use LCD displays for all the vowels, so they can automatically adjust over the years to reflect ongoing vowel shifts while allowing you to keep typing phonetically.
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
