@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/2150/">
-  <img src="https://imgs.xkcd.com/comics/xkeyboarcd.png" alt="XKeyboarCD" height="260" />
+<a href="https://xkcd.com/802/">
+  <img src="https://imgs.xkcd.com/comics/online_communities_2.png" alt="Online Communities 2" height="260" />
 </a>
 
-**xkcd #2150: XKeyboarCD**
+**xkcd #802: Online Communities 2**
 
-> The key caps use LCD displays for all the vowels, so they can automatically adjust over the years to reflect ongoing vowel shifts while allowing you to keep typing phonetically.
+> Best trivia I learned while working on this: 'Man, Farmville is so huge! Do you realize it's the second-biggest browser-based social-networking-centered farming game in the WORLD?' Then you wait for the listener to do a double-take.
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
