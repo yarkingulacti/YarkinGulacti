@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/2387/">
-  <img src="https://imgs.xkcd.com/comics/blair_witch.png" alt="Blair Witch" height="260" />
+<a href="https://xkcd.com/1157/">
+  <img src="https://imgs.xkcd.com/comics/sick_day.png" alt="Sick Day" height="260" />
 </a>
 
-**xkcd #2387: Blair Witch**
+**xkcd #1157: Sick Day**
 
-> "Are you concerned the witches won't breed in captivity?" "Honestly, we're more concerned that they WILL. We don't know what it involves, but our biologists theorize that it's 'harrowing.'"
+> Wikipedia path: Virus -> Immune system -> Innate immune system -> Parasites -> List of parasites of humans -> Naegleria fowleri -> Primary amoebic meningoencephalitis -> Deciding I DEFINITELY shouldn't connect an aquarium pump to my sinuses
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
