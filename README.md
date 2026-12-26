@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/1157/">
-  <img src="https://imgs.xkcd.com/comics/sick_day.png" alt="Sick Day" height="260" />
+<a href="https://xkcd.com/414/">
+  <img src="https://imgs.xkcd.com/comics/mistranslations.png" alt="Mistranslations" height="260" />
 </a>
 
-**xkcd #1157: Sick Day**
+**xkcd #414: Mistranslations**
 
-> Wikipedia path: Virus -> Immune system -> Innate immune system -> Parasites -> List of parasites of humans -> Naegleria fowleri -> Primary amoebic meningoencephalitis -> Deciding I DEFINITELY shouldn't connect an aquarium pump to my sinuses
+> Oh, I think this word might mean 'Crisco'!
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
