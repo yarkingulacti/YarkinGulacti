@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/414/">
-  <img src="https://imgs.xkcd.com/comics/mistranslations.png" alt="Mistranslations" height="260" />
+<a href="https://xkcd.com/3128/">
+  <img src="https://imgs.xkcd.com/comics/thread_meeting.png" alt="Thread Meeting" height="260" />
 </a>
 
-**xkcd #414: Mistranslations**
+**xkcd #3128: Thread Meeting**
 
-> Oh, I think this word might mean 'Crisco'!
+> Hey, so did you ever finish your video series about Cassie and the caterpillar morph? I loved the first three, but never ... no, sorry, I get it, this isn't the place. Sorry! Sorry.
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
