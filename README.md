@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/3128/">
-  <img src="https://imgs.xkcd.com/comics/thread_meeting.png" alt="Thread Meeting" height="260" />
+<a href="https://xkcd.com/3289/">
+  <img src="https://imgs.xkcd.com/comics/highway_signs.png" alt="Highway Signs" height="260" />
 </a>
 
-**xkcd #3128: Thread Meeting**
+**xkcd #3289: Highway Signs**
 
-> Hey, so did you ever finish your video series about Cassie and the caterpillar morph? I loved the first three, but never ... no, sorry, I get it, this isn't the place. Sorry! Sorry.
+> Highway engineers like Planck units because, like the speed of light, the energy capacity of a typical car's gas tank is 1.
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
