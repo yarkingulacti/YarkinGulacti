@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/3289/">
-  <img src="https://imgs.xkcd.com/comics/highway_signs.png" alt="Highway Signs" height="260" />
+<a href="https://xkcd.com/1136/">
+  <img src="https://imgs.xkcd.com/comics/broken_mirror.png" alt="Broken Mirror" height="260" />
 </a>
 
-**xkcd #3289: Highway Signs**
+**xkcd #1136: Broken Mirror**
 
-> Highway engineers like Planck units because, like the speed of light, the energy capacity of a typical car's gas tank is 1.
+> 'I see you're in this mood again.' 'I am always in this mood.'
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
