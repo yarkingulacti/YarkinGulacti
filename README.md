@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/316/">
-  <img src="https://imgs.xkcd.com/comics/loud_sex.png" alt="Loud Sex" height="260" />
+<a href="https://xkcd.com/1498/">
+  <img src="https://imgs.xkcd.com/comics/terry_pratchett.png" alt="Terry Pratchett" height="260" />
 </a>
 
-**xkcd #316: Loud Sex**
+**xkcd #1498: Terry Pratchett**
 
-> Spherical or parabolic reflectors would of course lead to aberrant behavior.
+> Thank you for teaching us how big our world is by sharing so many of your own.
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
