@@ -81,13 +81,13 @@ Status:      May be slow to respond, probably debugging a haunted YAML file 👻
 <!-- RANDOM-COMIC:START -->
 ## 🎲 Random comic break, because brains need snacks
 
-<a href="https://xkcd.com/1498/">
-  <img src="https://imgs.xkcd.com/comics/terry_pratchett.png" alt="Terry Pratchett" height="260" />
+<a href="https://xkcd.com/3162/">
+  <img src="https://imgs.xkcd.com/comics/heart_mountain.png" alt="Heart Mountain" height="260" />
 </a>
 
-**xkcd #1498: Terry Pratchett**
+**xkcd #3162: Heart Mountain**
 
-> Thank you for teaching us how big our world is by sharing so many of your own.
+> Even geology papers about Heart Mountain are like, "Look, we all agree this 'volcanic gas earthquake hovercraft' thing seems like it can't possibly be right, but..."
 
 <sub>Auto-shuffled by GitHub Actions. If this comic explains production, please open an incident.</sub>
 <!-- RANDOM-COMIC:END -->
